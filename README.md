@@ -71,9 +71,12 @@ apple-clone/
     |-- main.jsx
   |- .eslintrc.json
   |- .gitignore
+  |- app-preview.png
+  |- app-running.png
   |- bun.lock
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- postcss.config.js
   |- tailwind.config.js
